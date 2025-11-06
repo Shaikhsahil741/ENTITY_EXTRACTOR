@@ -1,0 +1,5 @@
+LLaMA (via Ollama):
+- Handles natural sentences and context better.
+- Requires local model (~4–7 GB).
+- JSON parsing may need cleanup.
+- More flexible than regex; slower and less deterministic.
